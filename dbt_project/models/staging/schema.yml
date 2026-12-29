@@ -1,0 +1,31 @@
+version: 2
+
+models:
+  - name: stg_weather
+    description: "Cleaned hourly weather data for Cairo"
+
+    columns:
+      - name: city
+        data_tests:
+          - not_null
+
+      - name: weather_date
+        data_tests:
+          - not_null
+          - unique
+
+      - name: temperature
+        data_tests:
+          - not_null
+
+      - name: humidity
+        data_tests:
+          - not_null
+
+      - name: precipitation
+        data_tests:
+          - not_null
+
+      - name: wind_speed
+        data_tests:
+          - not_null

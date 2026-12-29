@@ -1,0 +1,16 @@
+name: cairo_weather
+version: "1.0.0"
+config-version: 2
+
+profile: cairo_weather
+
+model-paths: ["models"]
+
+models:
+  cairo_weather:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
+
+

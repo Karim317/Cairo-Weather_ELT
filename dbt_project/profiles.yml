@@ -1,0 +1,10 @@
+cairo_weather:
+  target: dev
+
+  outputs:
+    dev:
+      type: duckdb
+      path: /opt/airflow/data/weather.duckdb
+      schema: main
+      threads: 1
+
